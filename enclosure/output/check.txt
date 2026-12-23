@@ -1,0 +1,22 @@
+PASS base valid single solid 1 solid
+PASS lid valid single solid 1 solid
+PASS base/lid no overlap 0.0000
+PASS pcb no overlap with case 0.0000
+PASS esp32 no overlap with case 0.0000
+PASS usb no overlap with case 0.0000
+PASS sht31 no overlap with case 0.0000
+PASS sw1 no overlap with case 0.0000
+PASS sw2 no overlap with case 0.0000
+PASS led1 no overlap with case 0.0000
+PASS led2 no overlap with case 0.0000
+PASS USB plug 12x6 passes 0.0000
+PASS button path clear 
+PASS led path clear 
+PASS screw path clear 
+PASS M2.5x12 engagement 4.4 mm of 6.0
+PASS screw to antenna >= 15 16.4 mm
+PASS base.stl watertight, on bed size 65.0x45.0x15.1
+PASS base.step reimport volume 12.0 cm3
+PASS lid.stl watertight, on bed size 65.0x45.0x8.4
+PASS lid.step reimport volume 6.6 cm3
+RESULT PASS 0
